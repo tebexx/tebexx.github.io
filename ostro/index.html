@@ -153,7 +153,7 @@
         <section class="section" id="architecture">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title" data-i18n="ostro.archTitle">Caratteristiche</h2>
+                    <h2 class="section-title" data-i18n="ostro.archTitle">Perché Ostro</h2>
                     <div class="section-divider"></div>
                 </div>
                 <p class="ostro-arch-intro" data-i18n="ostro.archIntro">Pensato per garantire precisione, sicurezza e indipendenza dal cloud.</p>
@@ -241,28 +241,34 @@
             </div>
         </section>
 
-        <!-- Roadmap: features actively being built, kept honestly separate
-             from the "Architettura Tecnica" section above (which only lists
-             what already works). -->
-        <section class="section" id="roadmap">
+        <!-- Features: shipped ones first (cyan "Disponibile" badge), then
+             the ones still being built (amber "In Sviluppo" badge), so the
+             status of each is always honest at a glance. -->
+        <section class="section" id="features">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title" data-i18n="ostro.roadmapTitle">In Sviluppo</h2>
+                    <h2 class="section-title" data-i18n="ostro.featuresTitle">Funzionalità</h2>
                     <div class="section-divider"></div>
                 </div>
-                <p class="ostro-arch-intro" data-i18n="ostro.roadmapIntro">Ostro è in continua evoluzione. Ecco le funzionalità in arrivo.</p>
+                <p class="ostro-arch-intro" data-i18n="ostro.featuresIntro">Cosa fa Ostro oggi e cosa sta arrivando.</p>
 
-                <div class="ostro-roadmap-grid">
-                    <div class="ostro-roadmap-card reveal-item">
-                        <span class="ostro-roadmap-badge" data-i18n="ostro.roadmapBadge">In Sviluppo</span>
-                        <h4 data-i18n="ostro.roadmap1Title">Report PDF</h4>
-                        <p data-i18n="ostro.roadmap1Text">Generazione di report PDF con i dati in tempo reale, richiedibili con un clic direttamente dalla dashboard.</p>
+                <div class="ostro-feature-grid">
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--live" data-i18n="ostro.featureBadgeLive">Disponibile</span>
+                        <h4 data-i18n="ostro.feature1Title">Report PDF</h4>
+                        <p data-i18n="ostro.feature1Text">Report PDF dei dati in tempo reale, generati con un clic direttamente dalla dashboard.</p>
                     </div>
 
-                    <div class="ostro-roadmap-card reveal-item">
-                        <span class="ostro-roadmap-badge" data-i18n="ostro.roadmapBadge">In Sviluppo</span>
-                        <h4 data-i18n="ostro.roadmap2Title">Spiegazione delle Query</h4>
-                        <p data-i18n="ostro.roadmap2Text">Una funzionalità che spiega in linguaggio semplice cosa fa ogni query, così anche chi non è tecnico può capire il risultato ottenuto.</p>
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--live" data-i18n="ostro.featureBadgeLive">Disponibile</span>
+                        <h4 data-i18n="ostro.feature2Title">Spiegazione delle Query</h4>
+                        <p data-i18n="ostro.feature2Text">Traduce ogni query SQL in linguaggio semplice, così anche chi non è tecnico capisce come è stato ottenuto il risultato.</p>
+                    </div>
+
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--wip" data-i18n="ostro.featureBadgeWip">In Sviluppo</span>
+                        <h4 data-i18n="ostro.feature3Title">Mappe Geospaziali Interattive</h4>
+                        <p data-i18n="ostro.feature3Text">Mappe interattive che collocano visivamente i dati sul territorio, per leggere a colpo d'occhio dove accade ciò che i numeri raccontano.</p>
                     </div>
                 </div>
             </div>
