@@ -63,9 +63,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 ariaSuffix: " — scopri di più",
                 closeBanner: "Chiudi",
                 viewProject: "Scopri il progetto",
+                statusInProgress: "In sviluppo",
                 comingSoonNote: "Presto anche questo vento avrà il suo progetto.",
                 descriptions: {
-                    Bora: "Vento freddo e secco da nord-est, tipico dell'Adriatico settentrionale: soffia spesso a raffiche improvvise e violente.",
+                    Bora: "Un vento che nasce dai dati satellitari. Bora trasforma le immagini grezze di Meteosat in dati pronti per il machine learning e addestra modelli a riconoscere le nuvole sulla costa del Senegal. Prossimo passo: prevederne il movimento nell'ora successiva.",
                     Levante: "Vento umido da est, proveniente dal mare aperto: porta cielo coperto e un'aria più mite e salmastra.",
                     Ostro: "Un vento da sud che abbatte le distanze. Ostro trasforma le parole in codice: interroga i database al posto tuo e restituisce dati e report visivi in pochi secondi. Nessun bisogno di conoscere l'SQL per chi cerca risposte, nessuna coda di richieste per il team IT.",
                     Ponente: "Vento da ovest, generalmente mite e regolare: accompagna spesso giornate serene nelle stagioni intermedie."
@@ -125,6 +126,39 @@ document.addEventListener('DOMContentLoaded', () => {
                 ctaSectionTitle: "Vuoi Portare Ostro nella tua Azienda?",
                 ctaSectionText: "Se gestisci dati che oggi richiedono query manuali o il supporto continuo di un team IT, parliamone: posso mostrarti come Ostro si adatta al tuo database.",
                 ctaEmailBtn: "Scrivimi"
+            },
+            bora: {
+                metaTitle: "Bora | Machine learning su dati satellitari",
+                metaDescription: "Bora trasforma le immagini grezze di Meteosat in dati pronti per il machine learning e addestra modelli a riconoscere le nuvole sulla costa del Senegal.",
+                kicker: "Machine learning su dati satellitari",
+                heroTitle: "Bora",
+                status: "In sviluppo",
+                ctaCode: "Vedi il codice su GitHub",
+                scrollDown: "Scorri giù",
+                statsTitle: "In numeri",
+                stat1Value: "360 GB → 1,6 GB",
+                stat1Desc: "Immagini grezze ridotte a un unico data cube",
+                stat2Value: "1344",
+                stat2Desc: "Istanti, uno ogni 15 minuti per due settimane",
+                stat3Value: "3",
+                stat3Desc: "Modelli a confronto",
+                stat4Value: "0,955",
+                stat4Desc: "IoU della U-Net rispetto alla Cloud Mask di EUMETSAT, su giorni mai visti in addestramento",
+                contextTitle: "Contesto",
+                contextText: "Sul Sahel i radar meteo sono quasi assenti e sull'oceano non ce ne sono: il satellite è lo strumento principale per osservare i temporali che dall'Africa passano all'Atlantico.",
+                featuresTitle: "Funzionalità",
+                badgeLive: "Disponibile",
+                badgeWip: "In sviluppo",
+                feature1: "Data cube da immagini Meteosat",
+                feature2: "Riconoscimento delle nuvole: soglia fisica, gradient boosting e U-Net a confronto",
+                feature3: "Analisi degli errori per ora e luogo",
+                feature4: "Previsione a 0-60 minuti",
+                feature5: "API in container Docker",
+                techTitle: "Tecnologie",
+                figureAlt: "Mappe degli errori di tre modelli nel riconoscere le nuvole sulla costa del Senegal",
+                enlarge: "Ingrandisci",
+                zoomHint: "Tocca l'immagine per ingrandirla",
+                developedBy: "Sviluppato da Tobia Barbini"
             },
             contact: {
                 sectionTitle: "Contatti",
@@ -227,9 +261,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 ariaSuffix: ", learn more",
                 closeBanner: "Close",
                 viewProject: "Discover the project",
+                statusInProgress: "In progress",
                 comingSoonNote: "This wind will get its own project soon too.",
                 descriptions: {
-                    Bora: "A cold, dry northeasterly wind typical of the northern Adriatic, often blowing in sudden, violent gusts.",
+                    Bora: "A wind born from satellite data. Bora turns raw Meteosat images into machine-learning-ready data and trains models to detect clouds over the coast of Senegal. Next step: predicting how they move over the following hour.",
                     Levante: "A humid easterly wind off the open sea, bringing overcast skies and a milder, salty air.",
                     Ostro: "A southerly wind that closes distances. Ostro turns words into code: it queries databases for you and returns data and visual reports in seconds. No need to know SQL if you're looking for answers, no more request queues for the IT team.",
                     Ponente: "A generally mild, steady westerly wind, often accompanying clear skies in the shoulder seasons."
@@ -290,6 +325,39 @@ document.addEventListener('DOMContentLoaded', () => {
                 ctaSectionText: "If you manage data that currently requires manual queries or constant IT support, let's talk: I can show you how Ostro adapts to your database.",
                 ctaEmailBtn: "Get in Touch"
             },
+            bora: {
+                metaTitle: "Bora | Machine learning on satellite data",
+                metaDescription: "Bora turns raw Meteosat images into machine-learning-ready data and trains models to detect clouds over the coast of Senegal.",
+                kicker: "Machine learning on satellite data",
+                heroTitle: "Bora",
+                status: "In progress",
+                ctaCode: "View the code on GitHub",
+                scrollDown: "Scroll down",
+                statsTitle: "In numbers",
+                stat1Value: "360 GB → 1.6 GB",
+                stat1Desc: "Raw images reduced to a single data cube",
+                stat2Value: "1344",
+                stat2Desc: "Time slots, one every 15 minutes over two weeks",
+                stat3Value: "3",
+                stat3Desc: "Models compared",
+                stat4Value: "0.955",
+                stat4Desc: "U-Net IoU against EUMETSAT's Cloud Mask, on days not seen in training",
+                contextTitle: "Context",
+                contextText: "Weather radars are almost absent over the Sahel and there are none over the ocean: satellites are the main way to observe the storms that move from Africa to the Atlantic.",
+                featuresTitle: "Features",
+                badgeLive: "Available",
+                badgeWip: "In progress",
+                feature1: "Data cube from Meteosat images",
+                feature2: "Cloud detection: physical threshold, gradient boosting and U-Net compared",
+                feature3: "Error analysis by hour and location",
+                feature4: "0-60 minute nowcasting",
+                feature5: "Containerised API",
+                techTitle: "Technologies",
+                figureAlt: "Maps of the errors of three cloud detection models over the coast of Senegal",
+                enlarge: "Enlarge",
+                zoomHint: "Tap the image to zoom in",
+                developedBy: "Built by Tobia Barbini"
+            },
             contact: {
                 sectionTitle: "Contact",
                 lead: "If you have a project or collaboration in mind, or just want to chat about my background, drop me a line. I'd genuinely love to hear from you. I'm in Venice for now, but the wind is already turning toward new shores.",
@@ -348,11 +416,11 @@ document.addEventListener('DOMContentLoaded', () => {
         localStorage.setItem('site-lang', lang);
         document.documentElement.lang = lang;
 
-        // Sub-pages (e.g. privacy.html, ostro/index.html) carry their own
+        // Sub-pages (e.g. privacy.html, ostro/index.html, bora/index.html) carry their own
         // <title>/description rather than the homepage's, via a data-page
         // attribute on <body>.
         const page = document.body.dataset.page;
-        const pageMetaKeys = { privacy: 'privacy', ostro: 'ostro', 'ostro-privacy': 'ostroPrivacy' };
+        const pageMetaKeys = { privacy: 'privacy', ostro: 'ostro', 'ostro-privacy': 'ostroPrivacy', bora: 'bora' };
         const metaNamespace = pageMetaKeys[page];
         const titleKey = metaNamespace ? `${metaNamespace}.metaTitle` : 'meta.title';
         const descKey = metaNamespace ? `${metaNamespace}.metaDescription` : 'meta.description';
@@ -472,12 +540,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function animateStatValue(el, delay) {
             const original = el.textContent;
-            const matches = [...original.matchAll(/\d+/g)];
+            const matches = [...original.matchAll(/\d+(?:[.,]\d+)?/g)];
             if (!matches.length) return;
 
-            const targets = matches.map(m => parseInt(m[0], 10));
+            // Decimals keep their own precision and separator (0,955 / 0.955).
+            const targets = matches.map(m => ({
+                value: parseFloat(m[0].replace(',', '.')),
+                decimals: (m[0].split(/[.,]/)[1] || '').length,
+                separator: m[0].includes(',') ? ',' : '.'
+            }));
+            const startLang = currentLang;
 
             function frame(now, start) {
+                // A language switch has already written the new final text.
+                if (currentLang !== startLang) return;
                 const t = Math.min((now - start) / COUNT_DURATION, 1);
                 const eased = easeOutCubic(t);
 
@@ -485,7 +561,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 let cursor = 0;
                 matches.forEach((m, i) => {
                     result += original.slice(cursor, m.index);
-                    result += Math.round(targets[i] * eased).toString();
+                    const { value, decimals, separator } = targets[i];
+                    result += (value * eased).toFixed(decimals).replace('.', separator);
                     cursor = m.index + m[0].length;
                 });
                 result += original.slice(cursor);
@@ -635,7 +712,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // --- 5. Ostro Wind Banner (links out to the dedicated /ostro/ page) ---
+    // --- 5. Wind Banner (links out to each active project's own page) ---
     const owrInfoBanner = document.getElementById('owr-info-banner');
     const owrInfoClose = document.getElementById('owr-info-close');
     const owrInfoBadge = document.getElementById('owr-info-badge');
@@ -643,13 +720,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const owrInfoDesc = document.getElementById('owr-info-desc');
     const owrInfoNote = document.getElementById('owr-info-note');
     const owrInfoCta = document.getElementById('owr-info-cta');
+    const owrInfoStatus = document.getElementById('owr-info-status');
 
     // Wind info banner: opened by clicking any cardinal point on the rosa
     // dei venti (see buildWindRose below), always centered over the
     // compass itself (see .owr-info-banner in style.css) so it appears in
     // the same predictable spot regardless of which wind was clicked.
-    // Only the active wind (Ostro) gets a CTA, which links out to its
-    // dedicated page (/ostro/) instead of opening an in-page modal.
+    // Active winds (Bora and Ostro) get a CTA, which links out to their
+    // dedicated page (wind.url); the others show a "coming soon" note.
     function showWindBanner(wind) {
         if (!owrInfoBanner) return;
         const labels = translations[currentLang].windrose;
@@ -658,10 +736,11 @@ document.addEventListener('DOMContentLoaded', () => {
         owrInfoBadge.textContent = wind.letter;
         owrInfoTitle.textContent = wind.name;
         owrInfoDesc.textContent = desc;
+        owrInfoStatus.textContent = wind.inProgress ? labels.statusInProgress : '';
 
         if (wind.active) {
             owrInfoCta.textContent = labels.viewProject;
-            owrInfoCta.onclick = () => { window.location.href = '/ostro/'; };
+            owrInfoCta.onclick = () => { window.location.href = wind.url; };
             owrInfoNote.textContent = '';
         } else {
             owrInfoCta.textContent = '';
@@ -682,8 +761,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (owrInfoClose) owrInfoClose.addEventListener('click', hideWindBanner);
 
     // --- 5b. Ostro Page Components (spec-card flip, demo gallery) ---
-    // Static markup lives in ostro/index.html; these just wire up the
-    // interactions. No-ops on pages without these elements (index.html,
+    // Static markup lives in ostro/index.html and bora/index.html; these just
+    // wire up the interactions. No-ops on pages without these elements (index.html,
     // privacy.html), same as the other defensively-guarded listeners here.
     document.querySelectorAll('.spec-card').forEach(card => {
         const toggleFlip = () => {
@@ -702,7 +781,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.demo-screen-wrapper').forEach(wrapper => {
         const img = wrapper.querySelector('img');
         if (!img) return;
-        const open = () => openLightbox(img.src, img.alt);
+        const open = () => openLightbox(img.src, img.alt, wrapper.hasAttribute('data-zoom'));
         wrapper.addEventListener('click', open);
         wrapper.addEventListener('keydown', e => {
             if (e.key === 'Enter' || e.key === ' ') {
@@ -718,19 +797,32 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightboxClose = document.getElementById('lightbox-close');
     const lightboxOverlay = document.getElementById('lightbox-overlay');
 
-    function openLightbox(src, alt) {
+    function openLightbox(src, alt, zoomable = false) {
         if (!lightbox || !lightboxImg) return;
         lightboxImg.src = src;
         lightboxImg.alt = alt || '';
+        lightbox.classList.toggle('zoomable', zoomable);
         lightbox.classList.add('open');
         lightbox.setAttribute('aria-hidden', 'false');
     }
 
     function closeLightbox() {
         if (!lightbox) return;
-        lightbox.classList.remove('open');
+        lightbox.classList.remove('open', 'zoomed');
         lightbox.setAttribute('aria-hidden', 'true');
     }
+
+    // Wide figures (data-zoom) can be shown at full size: click toggles it,
+    // keeping the clicked point in view so the small labels are readable.
+    if (lightboxImg) lightboxImg.addEventListener('click', e => {
+        if (!lightbox.classList.contains('zoomable')) return;
+        const before = lightboxImg.getBoundingClientRect();
+        const x = (e.clientX - before.left) / before.width;
+        const y = (e.clientY - before.top) / before.height;
+        if (!lightbox.classList.toggle('zoomed')) return;
+        lightbox.scrollLeft = x * lightboxImg.offsetWidth - lightbox.clientWidth / 2;
+        lightbox.scrollTop = y * lightboxImg.offsetHeight - lightbox.clientHeight / 2;
+    });
 
     if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
     if (lightboxOverlay) lightboxOverlay.addEventListener('click', closeLightbox);
@@ -746,9 +838,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- 5c. Rosa dei Venti (project selector) ---
     // Ported from rosa-dei-venti.html: an interactive compass where each
-    // cardinal point is a project slot. Only Ostro is active for now;
-    // clicking it opens the wind banner above, which links out to
-    // /ostro/.
+    // cardinal point is a project slot. Bora and Ostro are active; clicking
+    // one opens the wind banner above, which links out to its page.
     (function buildWindRose() {
         const root = document.getElementById('owr-root');
         const needle = document.getElementById('owr-needle');
@@ -756,9 +847,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!root || !needle || !svg) return;
 
         const OWR_WINDS = [
-            { name: "Bora", letter: "N", bearing: 0, active: false },
+            { name: "Bora", letter: "N", bearing: 0, active: true, url: "/bora/", inProgress: true },
             { name: "Levante", letter: "E", bearing: 90, active: false },
-            { name: "Ostro", letter: "S", bearing: 180, active: true },
+            { name: "Ostro", letter: "S", bearing: 180, active: true, url: "/ostro/" },
             { name: "Ponente", letter: "O", bearing: 270, active: false }
         ];
         const OWR_MINOR_BEARINGS = [45, 135, 225, 315];

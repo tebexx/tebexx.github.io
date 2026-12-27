@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bora | Machine learning su dati satellitari</title>
+    <meta name="description" content="Bora trasforma le immagini grezze di Meteosat in dati pronti per il machine learning e addestra modelli a riconoscere le nuvole sulla costa del Senegal.">
+    <meta name="author" content="Tobia Barbini">
+
+    <link rel="icon" type="image/svg+xml" href="/bora/favicon.svg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tobiabarbini.com/bora/">
+    <meta property="og:title" content="Bora | Machine learning su dati satellitari">
+    <meta property="og:description" content="Bora trasforma le immagini grezze di Meteosat in dati pronti per il machine learning e addestra modelli a riconoscere le nuvole sulla costa del Senegal.">
+    <meta property="og:image" content="https://tobiabarbini.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Stylesheet (Outfit + Plus Jakarta Sans are self-hosted via @font-face in here) -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="bora">
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Header: Bora wordmark (same wind symbol as Ostro) and language switch -->
+    <header class="header">
+        <div class="container header-container">
+            <span class="ostro-logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 8h9.5a2.5 2.5 0 1 0-2.5-2.5"></path>
+                    <path d="M3 12h14.5a2.5 2.5 0 1 1-2.5 2.5"></path>
+                    <path d="M3 16h6.5a2.5 2.5 0 1 1-2.5 2.5"></path>
+                </svg>
+                Bora
+            </span>
+
+            <div class="header-actions">
+                <div class="lang-switch" id="lang-switch">
+                    <button class="lang-btn" data-lang="it" aria-label="Italiano" title="Italiano">
+                        <svg viewBox="0 0 3 2" width="22" height="15" aria-hidden="true">
+                            <rect width="1" height="2" x="0" fill="#009246"></rect>
+                            <rect width="1" height="2" x="1" fill="#F1F2F1"></rect>
+                            <rect width="1" height="2" x="2" fill="#CE2B37"></rect>
+                        </svg>
+                    </button>
+                    <button class="lang-btn" data-lang="en" aria-label="English" title="English">
+                        <svg viewBox="0 0 60 36" width="22" height="15" aria-hidden="true">
+                            <rect width="60" height="36" fill="#012169"></rect>
+                            <line x1="0" y1="0" x2="60" y2="36" stroke="#FFFFFF" stroke-width="7"></line>
+                            <line x1="60" y1="0" x2="0" y2="36" stroke="#FFFFFF" stroke-width="7"></line>
+                            <line x1="0" y1="0" x2="60" y2="36" stroke="#C8102E" stroke-width="3"></line>
+                            <line x1="60" y1="0" x2="0" y2="36" stroke="#C8102E" stroke-width="3"></line>
+                            <rect x="24" width="12" height="36" fill="#FFFFFF"></rect>
+                            <rect y="12" width="60" height="12" fill="#FFFFFF"></rect>
+                            <rect x="27" width="6" height="36" fill="#C8102E"></rect>
+                            <rect y="15" width="60" height="6" fill="#C8102E"></rect>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-glow" id="hero-glow" aria-hidden="true"></div>
+            <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+            <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tagline reveal-item" data-i18n="bora.kicker">Machine learning su dati satellitari</span>
+                    <h1 class="hero-title reveal-item" data-i18n="bora.heroTitle">Bora</h1>
+                    <span class="ostro-feature-badge ostro-feature-badge--wip hero-status reveal-item" data-i18n="bora.status">In sviluppo</span>
+                    <div class="hero-cta reveal-item">
+                        <a href="https://github.com/tebexx/west-africa-clouds" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="bora.ctaCode">Vedi il codice su GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#stats" class="scroll-down-btn" aria-label="Scorri giù" data-i18n-aria="bora.scrollDown">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+            </a>
+        </section>
+
+        <section class="section" id="stats">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="bora.statsTitle">In numeri</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="ostro-stats-grid ostro-stats-grid--stack">
+                    <div class="ostro-stat-card reveal-item">
+                        <div class="ostro-stat-value" data-i18n="bora.stat1Value">360 GB → 1,6 GB</div>
+                        <p class="ostro-stat-desc" data-i18n="bora.stat1Desc">Immagini grezze ridotte a un unico data cube</p>
+                    </div>
+                    <div class="ostro-stat-card reveal-item">
+                        <div class="ostro-stat-value" data-i18n="bora.stat2Value">1344</div>
+                        <p class="ostro-stat-desc" data-i18n="bora.stat2Desc">Istanti, uno ogni 15 minuti per due settimane</p>
+                    </div>
+                    <div class="ostro-stat-card reveal-item">
+                        <div class="ostro-stat-value" data-i18n="bora.stat3Value">3</div>
+                        <p class="ostro-stat-desc" data-i18n="bora.stat3Desc">Modelli a confronto</p>
+                    </div>
+                    <div class="ostro-stat-card reveal-item">
+                        <div class="ostro-stat-value" data-i18n="bora.stat4Value">0,955</div>
+                        <p class="ostro-stat-desc" data-i18n="bora.stat4Desc">IoU della U-Net rispetto alla Cloud Mask di EUMETSAT, su giorni mai visti in addestramento</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="context">
+            <div class="container">
+                <div class="about-text reveal-item" style="max-width: 780px; margin: 0 auto;">
+                    <h3 data-i18n="bora.contextTitle">Contesto</h3>
+                    <p data-i18n="bora.contextText">Sul Sahel i radar meteo sono quasi assenti e sull'oceano non ce ne sono: il satellite è lo strumento principale per osservare i temporali che dall'Africa passano all'Atlantico.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="bora.featuresTitle">Funzionalità</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="ostro-feature-grid">
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--live" data-i18n="bora.badgeLive">Disponibile</span>
+                        <h4 data-i18n="bora.feature1">Data cube da immagini Meteosat</h4>
+                    </div>
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--live" data-i18n="bora.badgeLive">Disponibile</span>
+                        <h4 data-i18n="bora.feature2">Riconoscimento delle nuvole: soglia fisica, gradient boosting e U-Net a confronto</h4>
+                    </div>
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--live" data-i18n="bora.badgeLive">Disponibile</span>
+                        <h4 data-i18n="bora.feature3">Analisi degli errori per ora e luogo</h4>
+                    </div>
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--wip" data-i18n="bora.badgeWip">In sviluppo</span>
+                        <h4 data-i18n="bora.feature4">Previsione a 0-60 minuti</h4>
+                    </div>
+                    <div class="ostro-feature-card reveal-item">
+                        <span class="ostro-feature-badge ostro-feature-badge--wip" data-i18n="bora.badgeWip">In sviluppo</span>
+                        <h4 data-i18n="bora.feature5">API in container Docker</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tech">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="bora.techTitle">Tecnologie</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="tech-tags reveal-item">
+                    <span>Python</span>
+                    <span>PyTorch</span>
+                    <span>scikit-learn</span>
+                    <span>xarray</span>
+                    <span>Zarr</span>
+                    <span>satpy</span>
+                    <span>MLflow</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Error maps: wide, small labels, so it opens in a zoomable lightbox -->
+        <section class="section" id="maps">
+            <div class="container">
+                <figure class="reveal-item">
+                    <div class="demo-screen-wrapper" data-zoom tabindex="0" role="button" aria-label="Ingrandisci" data-i18n-aria="bora.enlarge">
+                        <img src="/bora/task_a_error_maps.png" width="2112" height="688" alt="Mappe degli errori di tre modelli nel riconoscere le nuvole sulla costa del Senegal" data-i18n-alt="bora.figureAlt" loading="lazy">
+                    </div>
+                    <figcaption class="figure-caption">Contains modified EUMETSAT Meteosat data 2025</figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; <span id="year">2026</span> Bora &middot; <span data-i18n="bora.developedBy">Sviluppato da Tobia Barbini</span></p>
+            <div class="footer-links">
+                <a href="/privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                <a href="#hero" data-i18n="footer.backToTop">Torna all'inizio</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="image-lightbox" class="lightbox" aria-hidden="true">
+        <div class="lightbox-overlay" id="lightbox-overlay"></div>
+        <button class="lightbox-close" id="lightbox-close" aria-label="Chiudi" data-i18n-aria="windrose.closeBanner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <p class="lightbox-caption">Contains modified EUMETSAT Meteosat data 2025</p>
+        <p class="lightbox-rotate-hint" data-i18n="bora.zoomHint">Tocca l'immagine per ingrandirla</p>
+    </div>
+
+    <!-- Script -->
+    <script src="/script.js"></script>
+</body>
+</html>

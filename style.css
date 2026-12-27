@@ -971,7 +971,8 @@ button, input, textarea {
     gap: 8px;
 }
 
-.skills-tags span {
+.skills-tags span,
+.tech-tags span {
     font-size: 0.85rem;
     font-weight: 300;
     color: var(--color-text-light);
@@ -1323,8 +1324,8 @@ button, input, textarea {
 }
 
 /* Wind info banner: a floating card describing whichever wind was
-   clicked; for the active one (Ostro) it also links through to the full
-   project specs modal. Always centered over the compass itself — same
+   clicked; for the active ones (Bora, Ostro) it also links through to the
+   project page. Always centered over the compass itself — same
    spot every time regardless of which wind triggered it — rather than
    anchored next to each point, which read as jumping around unpredictably
    between clicks. */
@@ -2089,6 +2090,95 @@ button, input, textarea {
     }
 }
 
+/* Zoomed lightbox (data-zoom figures only): full-size image, scrollable.
+   margin:auto, not centred flex alignment, so no edge gets cut off. */
+.lightbox.zoomable .lightbox-img {
+    cursor: zoom-in;
+}
+
+.lightbox.zoomed {
+    overflow: auto;
+    overscroll-behavior: contain;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0;
+}
+
+.lightbox.zoomed .lightbox-overlay {
+    position: fixed;
+}
+
+.lightbox.zoomed .lightbox-img {
+    flex: 0 0 auto;
+    margin: auto;
+    max-width: none;
+    max-height: none;
+    cursor: zoom-out;
+}
+
+.lightbox.zoomed .lightbox-rotate-hint {
+    display: none;
+}
+
+/* The figure is white: keep the close button visible over it. */
+.lightbox.zoomed .lightbox-close {
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 50%;
+    color: var(--color-text);
+}
+
+.lightbox-caption {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    pointer-events: none;
+}
+
+.lightbox.zoomed .lightbox-caption {
+    padding: 4px 0;
+    background: rgba(0, 0, 0, 0.85);
+}
+
+@media (max-width: 768px) and (orientation: portrait) {
+    .lightbox-caption {
+        bottom: 56px;
+    }
+}
+
+/* --- Bora page --- */
+.hero-status {
+    font-size: 0.8rem;
+    padding: 7px 16px;
+    margin-bottom: 24px;
+}
+
+.owr-info-status {
+    display: table;
+    margin: 12px 0 0;
+}
+
+.owr-info-status:empty {
+    display: none;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.figure-caption {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
 .modal-btn-row {
     display: flex;
     gap: 16px;
@@ -2199,6 +2289,11 @@ button, input, textarea {
     .ostro-feature-grid {
         grid-template-columns: 1fr;
         gap: 20px;
+    }
+
+    /* Bora's values ("360 GB → 1,6 GB") need the full width on phones. */
+    .ostro-stats-grid--stack {
+        grid-template-columns: 1fr;
     }
 
     .focus-card {
